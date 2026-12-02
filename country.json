@@ -1,0 +1,529 @@
+{
+  "name": "Tuvalu",
+  "slug": "tuvalu",
+  "iso2": "TV",
+  "accent": "#00247D",
+  "capital": "Funafuti",
+  "officialName": "Tuvalu",
+  "tagline": "Funafuti cabinet under Prime Minister Feleti Teo",
+  "population": "≈11,000",
+  "departmentsOnline": 8,
+  "languages": [
+    "Tuvaluan",
+    "English"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Follows the small Funafuti cabinet under Feleti Teo",
+    "Uses islands, island councils and villages",
+    "Names fisheries and the Trust Fund alongside health and education"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "fisheries",
+    "transport",
+    "home"
+  ],
+  "nationalFocus": "Funafuti clinic and school services, fishing licences, and the Tuvalu Trust Fund.",
+  "geo": {
+    "levels": [
+      "Island",
+      "Island council",
+      "Village"
+    ],
+    "regions": [
+      {
+        "name": "Funafuti",
+        "districts": [
+          {
+            "name": "Funafuti",
+            "areas": [
+              "Fongafale",
+              "Alapi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nanumea",
+        "districts": [
+          {
+            "name": "Nanumea",
+            "areas": [
+              "Nanumea"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nanumaga",
+        "districts": [
+          {
+            "name": "Nanumaga",
+            "areas": [
+              "Nanumaga"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Niutao",
+        "districts": [
+          {
+            "name": "Niutao",
+            "areas": [
+              "Niutao"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nui",
+        "districts": [
+          {
+            "name": "Nui",
+            "areas": [
+              "Nui"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vaitupu",
+        "districts": [
+          {
+            "name": "Vaitupu",
+            "areas": [
+              "Vaitupu"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nukufetau",
+        "districts": [
+          {
+            "name": "Nukufetau",
+            "areas": [
+              "Nukufetau"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nukulaelae",
+        "districts": [
+          {
+            "name": "Nukulaelae",
+            "areas": [
+              "Nukulaelae"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary democracy and Commonwealth realm. The monarch is head of state, represented by a governor-general. Parliament elects the prime minister.",
+  "executive": "Checked 2 December 2026: King Charles III is head of state, represented by the governor-general. Feleti Teo has been prime minister since 26 February 2024.",
+  "repoDescription": "Citizen desk for Tuvalu following the Funafuti cabinet under Prime Minister Feleti Teo, including health, education and fisheries. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://www.tuvalu.gov.tv/",
+    "https://www.tuvalu.tv/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health and Social Welfare",
+      "icon": "HeartPulse",
+      "description": "Health and social welfare run Princess Margaret Hospital in Funafuti and the outer-island clinics.",
+      "services": [
+        {
+          "name": "Princess Margaret Hospital referral",
+          "description": "Princess Margaret Hospital referral is handled by Ministry of Health and Social Welfare for a resident of Tuvalu."
+        },
+        {
+          "name": "Outer-island clinic record",
+          "description": "Outer-island clinic record is handled by Ministry of Health and Social Welfare for a resident of Tuvalu."
+        },
+        {
+          "name": "Public-health notice",
+          "description": "Public-health notice is handled by Ministry of Health and Social Welfare for a resident of Tuvalu."
+        }
+      ],
+      "commonIssues": [
+        "Princess Margaret Hospital referral does not show the applicant in Tuvalu",
+        "Outer-island clinic record was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Health and Social Welfare record"
+      ],
+      "documentTips": [
+        "Start Princess Margaret Hospital referral only after the identity document matches the spelling held by Ministry of Health and Social Welfare.",
+        "Keep the receipt for Outer-island clinic record; local counters in Tuvalu ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Princess Margaret Hospital referral",
+          "steps": [
+            {
+              "title": "Confirm Princess Margaret Hospital referral",
+              "body": "Check that Ministry of Health and Social Welfare is the body that accepts Princess Margaret Hospital referral for a resident of Tuvalu, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Princess Margaret Hospital referral. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Princess Margaret Hospital referral and save the reference number. Use it if you later ask about Public-health notice."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education, Youth and Sports",
+      "icon": "GraduationCap",
+      "description": "Education covers the primary and secondary schools, including Motufoua, and youth programmes.",
+      "services": [
+        {
+          "name": "Motufoua enrolment file",
+          "description": "Motufoua enrolment file is handled by Ministry of Education, Youth and Sports for a resident of Tuvalu."
+        },
+        {
+          "name": "School certificate",
+          "description": "School certificate is handled by Ministry of Education, Youth and Sports for a resident of Tuvalu."
+        },
+        {
+          "name": "Youth programme",
+          "description": "Youth programme is handled by Ministry of Education, Youth and Sports for a resident of Tuvalu."
+        }
+      ],
+      "commonIssues": [
+        "Motufoua enrolment file does not show the applicant in Tuvalu",
+        "School certificate was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Education, Youth and Sports record"
+      ],
+      "documentTips": [
+        "Start Motufoua enrolment file only after the identity document matches the spelling held by Ministry of Education, Youth and Sports.",
+        "Keep the receipt for School certificate; local counters in Tuvalu ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Motufoua enrolment file",
+          "steps": [
+            {
+              "title": "Confirm Motufoua enrolment file",
+              "body": "Check that Ministry of Education, Youth and Sports is the body that accepts Motufoua enrolment file for a resident of Tuvalu, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Motufoua enrolment file. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Motufoua enrolment file and save the reference number. Use it if you later ask about Youth programme."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "Finance covers the budget, customs and the Tuvalu Trust Fund relationship. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is handled by Ministry of Finance for a resident of Tuvalu."
+        },
+        {
+          "name": "Trust Fund report pointer",
+          "description": "Trust Fund report pointer is handled by Ministry of Finance for a resident of Tuvalu."
+        },
+        {
+          "name": "Treasury payment",
+          "description": "Treasury payment is handled by Ministry of Finance for a resident of Tuvalu."
+        }
+      ],
+      "commonIssues": [
+        "Customs declaration does not show the applicant in Tuvalu",
+        "Trust Fund report pointer was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Finance record"
+      ],
+      "documentTips": [
+        "Start Customs declaration only after the identity document matches the spelling held by Ministry of Finance.",
+        "Keep the receipt for Trust Fund report pointer; local counters in Tuvalu ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Customs declaration",
+          "steps": [
+            {
+              "title": "Confirm Customs declaration",
+              "body": "Check that Ministry of Finance is the body that accepts Customs declaration for a resident of Tuvalu, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Customs declaration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Customs declaration and save the reference number. Use it if you later ask about Treasury payment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "fisheries",
+      "name": "Ministry of Fisheries and Trade",
+      "icon": "Fish",
+      "description": "Fisheries and trade cover licence revenue that funds the state, and trade papers.",
+      "services": [
+        {
+          "name": "Fishing licence",
+          "description": "Fishing licence is handled by Ministry of Fisheries and Trade for a resident of Tuvalu."
+        },
+        {
+          "name": "Fish export certificate",
+          "description": "Fish export certificate is handled by Ministry of Fisheries and Trade for a resident of Tuvalu."
+        },
+        {
+          "name": "Trade registration",
+          "description": "Trade registration is handled by Ministry of Fisheries and Trade for a resident of Tuvalu."
+        }
+      ],
+      "commonIssues": [
+        "Fishing licence does not show the applicant in Tuvalu",
+        "Fish export certificate was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Fisheries and Trade record"
+      ],
+      "documentTips": [
+        "Start Fishing licence only after the identity document matches the spelling held by Ministry of Fisheries and Trade.",
+        "Keep the receipt for Fish export certificate; local counters in Tuvalu ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Fishing licence",
+          "steps": [
+            {
+              "title": "Confirm Fishing licence",
+              "body": "Check that Ministry of Fisheries and Trade is the body that accepts Fishing licence for a resident of Tuvalu, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Fishing licence. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Fishing licence and save the reference number. Use it if you later ask about Trade registration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport",
+      "name": "Ministry of Transport, Energy and Tourism",
+      "icon": "Ship",
+      "description": "Transport, energy and tourism cover inter-island shipping, electricity and the few tourism rules.",
+      "services": [
+        {
+          "name": "Inter-island shipping notice",
+          "description": "Inter-island shipping notice is handled by Ministry of Transport, Energy and Tourism for a resident of Tuvalu."
+        },
+        {
+          "name": "Electricity connection",
+          "description": "Electricity connection is handled by Ministry of Transport, Energy and Tourism for a resident of Tuvalu."
+        },
+        {
+          "name": "Tourism registration",
+          "description": "Tourism registration is handled by Ministry of Transport, Energy and Tourism for a resident of Tuvalu."
+        }
+      ],
+      "commonIssues": [
+        "Inter-island shipping notice does not show the applicant in Tuvalu",
+        "Electricity connection was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Transport, Energy and Tourism record"
+      ],
+      "documentTips": [
+        "Start Inter-island shipping notice only after the identity document matches the spelling held by Ministry of Transport, Energy and Tourism.",
+        "Keep the receipt for Electricity connection; local counters in Tuvalu ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inter-island shipping notice",
+          "steps": [
+            {
+              "title": "Confirm Inter-island shipping notice",
+              "body": "Check that Ministry of Transport, Energy and Tourism is the body that accepts Inter-island shipping notice for a resident of Tuvalu, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Inter-island shipping notice. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Inter-island shipping notice and save the reference number. Use it if you later ask about Tourism registration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "home",
+      "name": "Ministry of Home Affairs and Rural Development",
+      "icon": "Building2",
+      "description": "Home affairs works with island councils on rural development and local administration.",
+      "services": [
+        {
+          "name": "Island council grant",
+          "description": "Island council grant is handled by Ministry of Home Affairs and Rural Development for a resident of Tuvalu."
+        },
+        {
+          "name": "Rural project file",
+          "description": "Rural project file is handled by Ministry of Home Affairs and Rural Development for a resident of Tuvalu."
+        },
+        {
+          "name": "Local administration query",
+          "description": "Local administration query is handled by Ministry of Home Affairs and Rural Development for a resident of Tuvalu."
+        }
+      ],
+      "commonIssues": [
+        "Island council grant does not show the applicant in Tuvalu",
+        "Rural project file was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Home Affairs and Rural Development record"
+      ],
+      "documentTips": [
+        "Start Island council grant only after the identity document matches the spelling held by Ministry of Home Affairs and Rural Development.",
+        "Keep the receipt for Rural project file; local counters in Tuvalu ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Island council grant",
+          "steps": [
+            {
+              "title": "Confirm Island council grant",
+              "body": "Check that Ministry of Home Affairs and Rural Development is the body that accepts Island council grant for a resident of Tuvalu, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Island council grant. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Island council grant and save the reference number. Use it if you later ask about Local administration query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice, Communication and Foreign Affairs",
+      "icon": "Globe",
+      "description": "Justice, communication and foreign affairs are combined, covering courts, missions and broadcasting policy.",
+      "services": [
+        {
+          "name": "Court listing",
+          "description": "Court listing is handled by Ministry of Justice, Communication and Foreign Affairs for a resident of Tuvalu."
+        },
+        {
+          "name": "Consular assistance",
+          "description": "Consular assistance is handled by Ministry of Justice, Communication and Foreign Affairs for a resident of Tuvalu."
+        },
+        {
+          "name": "Communication licence",
+          "description": "Communication licence is handled by Ministry of Justice, Communication and Foreign Affairs for a resident of Tuvalu."
+        }
+      ],
+      "commonIssues": [
+        "Court listing does not show the applicant in Tuvalu",
+        "Consular assistance was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Justice, Communication and Foreign Affairs record"
+      ],
+      "documentTips": [
+        "Start Court listing only after the identity document matches the spelling held by Ministry of Justice, Communication and Foreign Affairs.",
+        "Keep the receipt for Consular assistance; local counters in Tuvalu ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Court listing",
+          "steps": [
+            {
+              "title": "Confirm Court listing",
+              "body": "Check that Ministry of Justice, Communication and Foreign Affairs is the body that accepts Court listing for a resident of Tuvalu, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Court listing. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Court listing and save the reference number. Use it if you later ask about Communication licence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "works",
+      "name": "Ministry of Public Works, Infrastructure, Environment and Disaster",
+      "icon": "Anchor",
+      "description": "Public works, the environment and disaster management are combined in one outer-island-facing ministry.",
+      "services": [
+        {
+          "name": "Seawall project",
+          "description": "Seawall project is handled by Ministry of Public Works, Infrastructure, Environment and Disaster for a resident of Tuvalu."
+        },
+        {
+          "name": "Disaster assessment",
+          "description": "Disaster assessment is handled by Ministry of Public Works, Infrastructure, Environment and Disaster for a resident of Tuvalu."
+        },
+        {
+          "name": "Environment notice",
+          "description": "Environment notice is handled by Ministry of Public Works, Infrastructure, Environment and Disaster for a resident of Tuvalu."
+        }
+      ],
+      "commonIssues": [
+        "Seawall project does not show the applicant in Tuvalu",
+        "Disaster assessment was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Public Works, Infrastructure, Environment and Disaster record"
+      ],
+      "documentTips": [
+        "Start Seawall project only after the identity document matches the spelling held by Ministry of Public Works, Infrastructure, Environment and Disaster.",
+        "Keep the receipt for Disaster assessment; local counters in Tuvalu ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Seawall project",
+          "steps": [
+            {
+              "title": "Confirm Seawall project",
+              "body": "Check that Ministry of Public Works, Infrastructure, Environment and Disaster is the body that accepts Seawall project for a resident of Tuvalu, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Seawall project. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Seawall project and save the reference number. Use it if you later ask about Environment notice."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
